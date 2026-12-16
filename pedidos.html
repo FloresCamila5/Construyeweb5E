@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Personalizar y comprar - Emily's Factory</title>
+  <link rel="stylesheet" href="pedidos.css">
+</head>
+<body>
+
+  <header class="barra">
+    <b>EMILY'S FACTORY</b>
+    <nav>
+      <a href="index.html">Inicio</a>
+      <a href="catalogo.html">Catálogo</a>
+    </nav>
+  </header>
+
+  <main>
+    <h2>Personalizar y comprar</h2>
+
+    <form action="pedidos.php" method="post">
+    <div class="pedido">
+
+      <div class="caja">
+        <p>Muñeca elegida</p>
+
+        <label for="muneca">Muñeca</label>
+        <select id="muneca">
+          <option data-nombre="Muñeca clásica" data-precio="350" >Muñeca clásica ($350)</option>
+          <option data-nombre="Muñeca royal" data-precio="550" >Muñeca royal ($550)</option>
+          <option data-nombre="Muñeca Me" data-precio="450" >Muñeca Me ($450)</option>
+          <option data-nombre="Baby Doll" data-precio="400" >Baby Doll ($400)</option>
+        </select>
+
+        <label for="tamano">Tamaño</label>
+        <select id="tamano">
+          <option data-nombre="Pequeña (20 cm)" data-precio="0">Pequeña (20 cm)</option>
+          <option data-nombre="Mediana (35 cm)" data-precio="80">Mediana (35 cm) (+$80)</option>
+          <option data-nombre="Grande (50 cm)" data-precio="160">Grande (50 cm) (+$160)</option>
+        </select>
+
+        <label for="pelo">Tipo de pelo</label>
+        <select id="pelo">
+          <option data-nombre="Liso" data-precio="0">Liso</option>
+          <option data-nombre="Ondulado" data-precio="20">Ondulado (+$20)</option>
+          <option data-nombre="Rizado" data-precio="30">Rizado (+$30)</option>
+          <option data-nombre="Trenzas" data-precio="40">Trenzas (+$40)</option>
+        </select>
+
+        <label for="color">Color de pelo</label>
+        <select id="color">
+          <option data-nombre="Negro" data-precio="0">Negro</option>
+          <option data-nombre="Castaño" data-precio="0">Castaño</option>
+          <option data-nombre="Rubio" data-precio="10">Rubio (+$10)</option>
+          <option data-nombre="Rojo" data-precio="15">Rojo (+$15)</option>
+          <option data-nombre="Fantasía (rosa, azul...)" data-precio="35">Fantasía (rosa, azul...) (+$35)</option>
+        </select>
+
+        <label for="ojos">Ojos</label>
+        <select id="ojos">
+          <option data-nombre="Bordados" data-precio="0">Bordados</option>
+          <option data-nombre="Botones" data-precio="10">Botones (+$10)</option>
+          <option data-nombre="De cristal" data-precio="35">De cristal (+$35)</option>
+        </select>
+
+        <label for="ropa">Vestimenta</label>
+        <select id="ropa">
+          <option data-nombre="Básica" data-precio="0">Básica</option>
+          <option data-nombre="Vestido" data-precio="45">Vestido (+$45)</option>
+          <option data-nombre="Disfraz" data-precio="70">Disfraz (+$70)</option>
+          <option data-nombre="Traje de gala" data-precio="110">Traje de gala (+$110)</option>
+        </select>
+
+        <label for="accesorios">Cantidad de accesorios</label>
+        <select id="accesorios" data-precio="25">
+          <option>0</option>
+          <option>1</option>
+          <option>2</option>
+          <option>3</option>
+          <option>4</option>
+          <option>5</option>
+        </select>
+
+        <label for="envio">Envío</label>
+        <select id="envio">
+          <option data-nombre="Entrega en persona" data-precio="0">Entrega en persona ($0)</option>
+          <option data-nombre="Local (misma ciudad)" data-precio="50">Local (misma ciudad) ($50)</option>
+          <option data-nombre="Nacional" data-precio="120">Nacional ($120)</option>
+        </select>
+
+        <label for="nombre">Tu nombre</label>
+        <input id="nombre" name="nombre" type="text" required>
+
+        <label for="telefono">Tu teléfono</label>
+        <input id="telefono" name="telefono" type="tel" required>
+      </div>
+
+     <div class="caja">
+        <h3>Tu cuenta</h3>
+        <table id="tabla"></table>
+        <p class="nota">Estos precios incluyen todo lo que ves. No hay cargos ocultos.</p>
+
+        <label for="resumen">Tu pedido</label>
+        <textarea id="resumen" name="resumen" rows="11" readonly></textarea>
+        <input type="hidden" id="total" name="total">
+        <p><button type="submit" class="oscuro">Enviar pedido</button></p>
+      </div>
+    </div>
+    </form>
+
+    <h2 id="como" style="margin-top:36px">Cómo pedir tu muñeca</h2>
+    <ol>
+      <li>Elige tu muñeca en el catálogo con el botón "Elegir".</li>
+      <li>Personalízala y revisa que la cuenta esté bien.</li>
+      <li>Escribe tu nombre y teléfono, y toca "Enviar pedido".</li>
+      <li>Verás tu número de pedido: mándalo por mensaje directo (DM) a Emily.</li>
+      <li>Te confirmo el pedido y te paso los datos de pago.</li>
+      <li>Al confirmar el pago, hago tu muñeca y te aviso cuando la envíe.</li>
+    </ol>
+
+    <h2>Garantías</h2>
+    <div class="garantia">
+      <ul>
+        <li>Tu muñeca se hace exactamente como el pedido que me mandaste.</li>
+        <li>Si llega con defecto de fabricación, la reparo o la cambio sin costo.</li>
+        <li>Si el paquete llega dañado, avísame en 48 horas con fotos.</li>
+        <li>El total que viste en esta página es el que pagas.</li>
+        <li>Los pedidos personalizados no tienen devolución, salvo defecto de fabricación.</li>
+      </ul>
+    </div>
+  </main>
+
+  <footer>Emily's Factory · Estilo y diseño personalizado</footer>
+
+ 
+  <script src="pedidos.js"></script>
+</body>
+</html>

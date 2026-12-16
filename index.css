@@ -1,0 +1,116 @@
+
+:root{
+  --fondo:#f8f8bb;
+  --texto:#2B2B33;
+  --suave:#656572;
+  --caja:#C5CED9;
+  --pestana:#eeb4c7;
+  --acento:#5B6B80;
+  --borde:#ccc3db;
+  --blanco:#FFFFFF;
+}
+
+*{box-sizing: border-box;}
+
+body{
+  margin: 0;
+  font-family: 'Monserrat',Arial,sans-serif;
+}
+
+.inicio{
+ position: relative;
+  min-height: 100vh;
+  min-height: 100svh;
+  color: var(--blanco);
+  background:
+    linear-gradient( rgba(0,0,0,.15),rgba(0,0,0,.30)),
+    url("inicio.jpeg") center 60% / cover no-repeat;
+  display: grid;
+  grid-template-columns: 1fr 230px;
+  grid-template-rows: auto 1fr auto;
+  gap: 20px;
+  padding: 35px 5%;
+}
+
+header {
+  grid-column: 1 / -1;
+  text-align: center;
+}
+
+.inicio .sub {
+  font-family: 'Syncopate', Arial, sans-serif;
+  font-size: clamp(.65rem, 1.5vw, .8rem);
+  letter-spacing: .2em;
+  text-transform: uppercase;
+  line-height: 1.7;
+  margin-top: 10px;
+}
+
+.inicio h1{
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  letter-spacing: .12em;
+  font-weight: 300;
+}
+.menu{
+  grid-column: 2;
+  grid-row: 2;
+  display: grid;
+  align-content: center;
+  gap: 16px;
+  width: 100%;
+}
+
+.inicio .boton {
+  display: block;
+  text-align: center;
+  text-decoration: none;
+  background: var(--blanco);
+  color: var(--texto);
+  border-radius: 30px;
+  padding: 20px;
+  font-family: 'Syncopate', Arial, sans-serif;
+  font-size: 15px;
+  letter-spacing: .15em;
+  box-shadow: 0 1px 8px var(--caja);
+  transition: .3s;
+}
+
+.inicio .boton:hover{
+  background: var(--caja);
+  transform: translateY(-3px);
+}
+
+
+
+footer{
+  color: var(--blanco);
+  position: fixed;
+  bottom: 0;
+  left:0;
+  width: 100%;
+  margin-top: auto;
+  padding: 15px;
+  text-align: center;
+  font-size: 11px;
+}
+
+@media (max-width: 600px) {
+  .inicio {
+    grid-template-columns: 1fr;
+    grid-template-rows: auto 1fr auto auto;
+    padding: 35px 25px;
+  }
+  .menu {
+    grid-column: 1;
+    grid-row: 2;
+    width: 75%;
+    max-width: 260px;
+    justify-self: end;
+  }
+  .inicio footer {
+    grid-column: 1;
+    grid-row: 4;
+    justify-self: center;
+    text-align: center;
+  }
+}

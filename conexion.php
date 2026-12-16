@@ -1,0 +1,4 @@
+<?php
+$conexion = mysqli_connect("localhost", "root", "", "tienda_emily");
+mysqli_set_charset($conexion, "utf8mb4");
+?>

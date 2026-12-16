@@ -1,0 +1,118 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@200;300&family=Syncopate&display=swap');
+
+
+:root{
+  --fondo:#F7F2EF;
+  --texto:#2B2B33;
+  --suave:#6E6E7A;
+  --caja:#C5CED9;
+  --pestana:#939EAB;
+  --acento:#5B6B80;
+  --borde:#D8CFC9;
+  --blanco:#FFFFFF;
+}
+*{box-sizing:border-box}
+body{
+    margin:0;background:var(--fondo);
+    color:var(--texto);
+    font-family:Arial,Helvetica,sans-serif;
+    line-height:1.5;
+    font-size:16px;
+}
+p{
+    font-family:'Montserrat',Arial,sans-serif;
+    font-weight:200;
+    letter-spacing:.12em;
+    text-transform:uppercase;
+    margin:0 0 .6em;
+}
+h1,h2,h3{
+    font-family:'Montserrat',Arial,sans-serif;
+    font-weight:200;
+    letter-spacing:.12em;
+    text-transform:uppercase;
+    margin:0 0 .6em;
+}
+h2{font-size:1.4rem}
+h3{font-size:1.05rem}
+a{color:inherit}
+
+.nota{color:var(--suave);font-size:.85rem}
+
+
+.btn, button{
+  font:inherit;
+  font-size:.8rem;
+  letter-spacing:.2em;
+  text-transform:uppercase;
+  background:var(--blanco);
+  color:var(--texto);
+  border:0;
+  border-radius:999px;
+  padding:12px 22px;
+  cursor:pointer;
+  text-decoration:none;
+  display:block;
+  text-align:center;
+}
+.btn.oscuro, button.oscuro{background:var(--acento);color:#fff}
+
+
+.barra{
+    display:flex;
+    flex-wrap:wrap;
+    gap:6px 20px;
+    align-items:center;
+    justify-content:space-between;
+    padding:14px 18px;
+    background:var(--caja);
+}
+.barra b{letter-spacing:.15em}
+.barra nav{display:flex;flex-wrap:wrap;gap:6px 18px}
+.barra a{
+    text-decoration:none;
+    text-transform:uppercase;
+    font-family:'Syncopate',Arial,sans-serif;
+    font-size:.62rem;
+    letter-spacing:.25em;
+}
+
+main{max-width:960px;margin:0 auto;padding:28px 18px 60px}
+footer{text-align:center;color:var(--suave);padding:20px;font-size:.8rem}
+
+
+.pedido{display:grid;gap:20px;grid-template-columns:1fr}
+@media (min-width:760px){.pedido{grid-template-columns:1.1fr .9fr}}
+
+.caja{background:var(--blanco);border-radius:20px;padding:20px}
+.vista{width:100%;height:190px;object-fit:cover;border-radius:14px}
+.caja label{display:block;
+    font-size:.75rem;
+    letter-spacing:.15em;
+    text-transform:uppercase;
+    margin:14px 0 4px;
+}
+.caja select,.caja textarea{
+    width:100%;
+    font:inherit;
+    padding:11px 12px;
+    border-radius:12px;
+    border:2px solid var(--borde);
+    background:var(--fondo);
+    color:var(--texto);
+}
+
+
+table{width:100%;border-collapse:collapse}
+td{padding:8px 0;border-bottom:1px dashed var(--borde);vertical-align:top}
+td:last-child{text-align:right;white-space:nowrap}
+tr.total td{border:0;font-size:1.4rem;font-weight:bold;padding-top:14px}
+
+
+.aviso{background:var(--blanco);border-radius:20px;padding:22px;text-align:center}
+.aviso .btn{max-width:260px;margin:14px auto 0}
+
+li{margin-bottom:8px}
+.garantia{background:var(--caja);border-radius:20px;padding:4px 22px 12px;margin-top:20px}
+
+.caja input{width:100%;font:inherit;padding:11px 12px;border-radius:12px;border:2px solid #D8CFC9;background:#F7F2EF;color:#2B2B33}
